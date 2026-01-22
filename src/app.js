@@ -92,7 +92,7 @@ app.use("/api", (req, res, next) => {
   );
   // routes(req, res, next);
   return res.status(503).json({
-    message: "Server under maintenance",
+    message: "Server under maintenance updated",
   });
 });
 
